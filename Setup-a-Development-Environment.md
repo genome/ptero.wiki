@@ -1,5 +1,6 @@
 ####Install VirtualBox and Vagrant
 > [VirtualBox](https://www.virtualbox.org/wiki/Downloads) 
+
 > [Vagrant](http://www.vagrantup.com/downloads.html)
   
 ####Clone the PTero Github repo
