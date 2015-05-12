@@ -39,7 +39,4 @@ cd perl-sdk
 PTERO_PERL_SDK_HOME=$PWD PTERO_WORKFLOW_SUBMIT_URL=http://localhost:7000/v1/workflows carton exec prove -vrl -I integration_tests integration_tests
 ```
  
-These tests are automatically run by the apipe-ci Jenkins service [here](https://apipe-ci.gsc.wustl.edu/view/Ptero/job/ptero_perl_sdk_integration_tests/).
- 
-###Genome Integration tests
-Changes to the Genome codebase are tested against the production PTero deployment.  The procedure is not yet fully specified.
+These tests are automatically run by the apipe-ci Jenkins service (private) [here](https://apipe-ci.gsc.wustl.edu/view/Ptero/job/ptero_perl_sdk_integration_tests/).
