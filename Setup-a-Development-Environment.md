@@ -1,6 +1,6 @@
 ####Install VirtualBox and Vagrant
->[VirtualBox](https://www.virtualbox.org/wiki/Downloads) 
-[Vagrant](http://www.vagrantup.com/downloads.html)
+> [VirtualBox](https://www.virtualbox.org/wiki/Downloads) 
+> [Vagrant](http://www.vagrantup.com/downloads.html)
   
 ####Clone the PTero Github repo
 The top-level repo contains submodules for each of the PTero services, common library code, and the perl SDK.
