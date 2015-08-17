@@ -1,5 +1,5 @@
-  * [POST /v1/workflows](#post-/v1/workflows)
-  * [GET /v1/workflows](#get-/v1/workflows)
+  * [POST /v1/workflows](#post-v1workflows)
+  * [GET /v1/workflows](#get-v1workflows)
 
 ### some other section
 blah
