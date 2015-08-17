@@ -13,14 +13,11 @@ Internal API Endpoints:
 ###JSON for content
 All `POST` and `PATCH` endpoints will accept requests only if their `Content-Type` header is set to `application/json`.  If you wish to gzip encode your requests, they must include the header `Content-Encoding` and it must be set to `gzip`.
 
-All responses will be of type `application/json`.  If you want to receive gzipped response bodies, requests should contain the `Accept-Encoding` header and set it to `gzip`.  This does not guarantee that a response body will be gzipped, as the server will only gzip "large" response bodies.
+All responses will have content of type `application/json`.
 
 ---
 ###POST /v1/workflows
-Accepted Request Headers:
-  * `content-encoding` is optional and if specified can be set to `identity` or `gzip`.
-  * `accept-encoding` is optional and if specified can be set to `gzip`.
-
+This is the entry point for launching a workflow.  Your request body is validated using [this json-schema](https://github.com/genome/ptero-workflow/blob/master/ptero_workflow/api/v1/schemas/post_workflow.json).  Workflows are executed as soon as they are POSTed.  A successful response will have `status code: 201 created`, as well as a `Location` header providing the url to the POSTed workflow.  
 
 ---
 ###GET /v1/workflows
