@@ -36,7 +36,7 @@ tox -re dev
 This will launch a set of PTero services and write logs to the active terminal.  To exit use **`<Ctrl-C>`**.  While the services are running in this terminal, in another terminal you can launch the perl-sdk integration tests:
 >```
 cd perl-sdk
-PTERO_PERL_SDK_HOME=$PWD PTERO_WORKFLOW_SUBMIT_URL=http://localhost:7000/v1/workflows carton exec prove -vrl -I integration_tests integration_tests
+PTERO_PERL_SDK_HOME=$PWD PTERO_WORKFLOW_SUBMIT_URL=http://localhost:7000/v1/workflows carton exec prove -vrl -I t integration_tests
 ```
  
-These tests are automatically run by the apipe-ci Jenkins service (private) [here](https://apipe-ci.gsc.wustl.edu/view/Ptero/job/ptero_perl_sdk_integration_tests/).
+These tests are automatically run by the apipe-ci Jenkins service (private) [here](https://apipe-ci.gsc.wustl.edu/view/Ptero/job/ptero_submodule_update/).
