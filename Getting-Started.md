@@ -7,12 +7,6 @@
 The top-level repo contains submodules for each of the PTero services, common library code, and the perl SDK.
 > ```
 git clone https://github.com/genome/ptero.git
-```
- 
-####Fork PTero submodule repos
-While you could fork all of them, you'll most likely only want to fork [workflow](https://github.com/genome/ptero-workflow.git), [shell-command](https://github.com/genome/ptero-shell-command.git), [lsf](https://github.com/genome/ptero-lsf.git), [common](https://github.com/genome/ptero-common.git), and [perl-sdk](https://github.com/genome/ptero-perl-sdk.git).
-####Initialize the repo
->```
 cd ptero;
 git submodule update --init
 ```
