@@ -14,13 +14,13 @@ While you could fork all of them, you'll most likely only want to fork [workflow
 ####Initialize the repo
 >```
 cd ptero;
-./ptero init -u <github-username>
+git submodule update --init
 ```
  
 ####Launch the virtual machine
 The `VagrantFile` in the base of the repo will launch a virtual machine that contains a **copy** of the current directory.  The **copying** only happens when the virtual machine is provisioned, and does not go in the other direction (from the vm back to the host machine), so any changes you make will only be on the virtual machine.  In addition to the PTero code, it will have installed all the packages you'll need to get started developing PTero. 
 > ```
-vagrant up
+vagrant up;
 vagrant ssh
 ```
 
