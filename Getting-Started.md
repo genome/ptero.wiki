@@ -23,3 +23,5 @@ The `VagrantFile` in the base of the repo will launch a virtual machine that con
 vagrant up
 vagrant ssh
 ```
+
+You're now ready to run the tests, [here's how](https://github.com/genome/ptero/wiki/Running-Tests)
